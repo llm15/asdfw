@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T02:30:40.567Z",
+  "updatedAt": "2026-12-07T06:57:35.498Z",
   "routes": {
     "arn-jfk": {
       "origin": "ARN",
@@ -25,43 +25,30 @@
               {
                 "key": 261207,
                 "date": "2026-12-07",
-                "availableSeatsTotal": 22,
+                "availableSeatsTotal": 21,
                 "AG": 10,
                 "AP": 10,
-                "AB": 2
+                "AB": 1
               },
               {
                 "key": 261208,
                 "date": "2026-12-08",
-                "availableSeatsTotal": 20,
+                "availableSeatsTotal": 19,
                 "AG": 10,
                 "AP": 8,
-                "AB": 2
-              },
-              {
-                "key": 261210,
-                "date": "2026-12-10",
-                "availableSeatsTotal": 10,
-                "AG": 10
+                "AB": 1
               },
               {
                 "key": 261211,
                 "date": "2026-12-11",
-                "availableSeatsTotal": 13,
-                "AG": 10,
+                "availableSeatsTotal": 5,
+                "AG": 2,
                 "AP": 3
-              },
-              {
-                "key": 261212,
-                "date": "2026-12-12",
-                "availableSeatsTotal": 7,
-                "AG": 7
               },
               {
                 "key": 261213,
                 "date": "2026-12-13",
-                "availableSeatsTotal": 14,
-                "AG": 10,
+                "availableSeatsTotal": 4,
                 "AP": 4
               },
               {
@@ -71,32 +58,18 @@
                 "AG": 5
               },
               {
-                "key": 270108,
-                "date": "2027-01-08",
-                "availableSeatsTotal": 14,
-                "AG": 10,
-                "AP": 4
-              },
-              {
-                "key": 270109,
-                "date": "2027-01-09",
-                "availableSeatsTotal": 14,
-                "AG": 10,
-                "AP": 4
-              },
-              {
                 "key": 270110,
                 "date": "2027-01-10",
-                "availableSeatsTotal": 14,
+                "availableSeatsTotal": 13,
                 "AG": 10,
-                "AP": 4
+                "AP": 3
               },
               {
                 "key": 270111,
                 "date": "2027-01-11",
-                "availableSeatsTotal": 14,
+                "availableSeatsTotal": 13,
                 "AG": 10,
-                "AP": 4
+                "AP": 3
               },
               {
                 "key": 270112,
@@ -370,16 +343,16 @@
               {
                 "key": 270311,
                 "date": "2027-03-11",
-                "availableSeatsTotal": 16,
+                "availableSeatsTotal": 15,
                 "AG": 10,
-                "AP": 6
+                "AP": 5
               },
               {
                 "key": 270312,
                 "date": "2027-03-12",
-                "availableSeatsTotal": 17,
+                "availableSeatsTotal": 15,
                 "AG": 10,
-                "AP": 7
+                "AP": 5
               },
               {
                 "key": 270313,
@@ -750,12 +723,6 @@
                 "AG": 2
               },
               {
-                "key": 270625,
-                "date": "2027-06-25",
-                "availableSeatsTotal": 2,
-                "AG": 2
-              },
-              {
                 "key": 270626,
                 "date": "2027-06-26",
                 "availableSeatsTotal": 2,
@@ -766,12 +733,6 @@
                 "date": "2027-07-02",
                 "availableSeatsTotal": 1,
                 "AG": 1
-              },
-              {
-                "key": 270730,
-                "date": "2027-07-30",
-                "availableSeatsTotal": 2,
-                "AG": 2
               },
               {
                 "key": 270731,
@@ -794,12 +755,6 @@
               {
                 "key": 270806,
                 "date": "2027-08-06",
-                "availableSeatsTotal": 2,
-                "AG": 2
-              },
-              {
-                "key": 270807,
-                "date": "2027-08-07",
                 "availableSeatsTotal": 2,
                 "AG": 2
               },
@@ -896,12 +851,6 @@
               {
                 "key": 270831,
                 "date": "2027-08-31",
-                "availableSeatsTotal": 2,
-                "AG": 2
-              },
-              {
-                "key": 270904,
-                "date": "2027-09-04",
                 "availableSeatsTotal": 2,
                 "AG": 2
               },
@@ -1129,13 +1078,6 @@
                 "AP": 4
               },
               {
-                "key": 270130,
-                "date": "2027-01-30",
-                "availableSeatsTotal": 5,
-                "AG": 1,
-                "AP": 4
-              },
-              {
                 "key": 270131,
                 "date": "2027-01-31",
                 "availableSeatsTotal": 16,
@@ -1262,8 +1204,8 @@
               {
                 "key": 270311,
                 "date": "2027-03-11",
-                "availableSeatsTotal": 8,
-                "AG": 8
+                "availableSeatsTotal": 6,
+                "AG": 6
               },
               {
                 "key": 270405,
@@ -1307,8 +1249,8 @@
               {
                 "key": 270414,
                 "date": "2027-04-14",
-                "availableSeatsTotal": 4,
-                "AG": 4
+                "availableSeatsTotal": 2,
+                "AG": 2
               },
               {
                 "key": 270415,
@@ -1337,8 +1279,8 @@
               {
                 "key": 270421,
                 "date": "2027-04-21",
-                "availableSeatsTotal": 2,
-                "AG": 2
+                "availableSeatsTotal": 1,
+                "AG": 1
               },
               {
                 "key": 270422,
@@ -1370,12 +1312,6 @@
                 "date": "2027-05-03",
                 "availableSeatsTotal": 2,
                 "AB": 2
-              },
-              {
-                "key": 270511,
-                "date": "2027-05-11",
-                "availableSeatsTotal": 2,
-                "AG": 2
               },
               {
                 "key": 270512,
@@ -1428,12 +1364,6 @@
               {
                 "key": 270908,
                 "date": "2027-09-08",
-                "availableSeatsTotal": 2,
-                "AG": 2
-              },
-              {
-                "key": 270920,
-                "date": "2027-09-20",
                 "availableSeatsTotal": 2,
                 "AG": 2
               }
@@ -1514,10 +1444,9 @@
               {
                 "key": 261213,
                 "date": "2026-12-13",
-                "availableSeatsTotal": 16,
-                "AG": 10,
+                "availableSeatsTotal": 5,
                 "AP": 4,
-                "AB": 2
+                "AB": 1
               },
               {
                 "key": 261214,
@@ -1603,8 +1532,8 @@
               {
                 "key": 270118,
                 "date": "2027-01-18",
-                "availableSeatsTotal": 16,
-                "AG": 10,
+                "availableSeatsTotal": 12,
+                "AG": 6,
                 "AP": 6
               },
               {
@@ -1957,10 +1886,9 @@
               {
                 "key": 270407,
                 "date": "2027-04-07",
-                "availableSeatsTotal": 11,
+                "availableSeatsTotal": 9,
                 "AG": 2,
-                "AP": 7,
-                "AB": 2
+                "AP": 7
               },
               {
                 "key": 270408,
@@ -1999,14 +1927,14 @@
               {
                 "key": 270417,
                 "date": "2027-04-17",
-                "availableSeatsTotal": 3,
-                "AG": 3
+                "availableSeatsTotal": 1,
+                "AG": 1
               },
               {
                 "key": 270418,
                 "date": "2027-04-18",
-                "availableSeatsTotal": 3,
-                "AG": 3
+                "availableSeatsTotal": 1,
+                "AG": 1
               },
               {
                 "key": 270421,
@@ -2029,16 +1957,15 @@
               {
                 "key": 270424,
                 "date": "2027-04-24",
-                "availableSeatsTotal": 8,
-                "AG": 4,
-                "AP": 4
+                "availableSeatsTotal": 4,
+                "AG": 4
               },
               {
                 "key": 270425,
                 "date": "2027-04-25",
-                "availableSeatsTotal": 8,
+                "availableSeatsTotal": 7,
                 "AG": 4,
-                "AP": 4
+                "AP": 3
               },
               {
                 "key": 270426,
@@ -2115,8 +2042,8 @@
               {
                 "key": 270508,
                 "date": "2027-05-08",
-                "availableSeatsTotal": 8,
-                "AG": 4,
+                "availableSeatsTotal": 7,
+                "AG": 3,
                 "AP": 4
               },
               {
@@ -2290,36 +2217,6 @@
                 "AG": 2
               },
               {
-                "key": 270702,
-                "date": "2027-07-02",
-                "availableSeatsTotal": 2,
-                "AG": 2
-              },
-              {
-                "key": 270722,
-                "date": "2027-07-22",
-                "availableSeatsTotal": 2,
-                "AG": 2
-              },
-              {
-                "key": 270723,
-                "date": "2027-07-23",
-                "availableSeatsTotal": 2,
-                "AG": 2
-              },
-              {
-                "key": 270728,
-                "date": "2027-07-28",
-                "availableSeatsTotal": 2,
-                "AG": 2
-              },
-              {
-                "key": 270729,
-                "date": "2027-07-29",
-                "availableSeatsTotal": 2,
-                "AG": 2
-              },
-              {
                 "key": 270730,
                 "date": "2027-07-30",
                 "availableSeatsTotal": 2,
@@ -2464,12 +2361,6 @@
                 "AG": 2
               },
               {
-                "key": 270917,
-                "date": "2027-09-17",
-                "availableSeatsTotal": 2,
-                "AG": 2
-              },
-              {
                 "key": 270919,
                 "date": "2027-09-19",
                 "availableSeatsTotal": 4,
@@ -2575,13 +2466,6 @@
                 "AG": 4
               },
               {
-                "key": 261224,
-                "date": "2026-12-24",
-                "availableSeatsTotal": 4,
-                "AP": 3,
-                "AB": 1
-              },
-              {
                 "key": 261225,
                 "date": "2026-12-25",
                 "availableSeatsTotal": 16,
@@ -2604,22 +2488,14 @@
               {
                 "key": 261231,
                 "date": "2026-12-31",
-                "availableSeatsTotal": 13,
-                "AG": 10,
-                "AP": 3
+                "availableSeatsTotal": 10,
+                "AG": 10
               },
               {
                 "key": 270106,
                 "date": "2027-01-06",
                 "availableSeatsTotal": 6,
                 "AG": 6
-              },
-              {
-                "key": 270107,
-                "date": "2027-01-07",
-                "availableSeatsTotal": 10,
-                "AG": 8,
-                "AB": 2
               },
               {
                 "key": 270110,
@@ -2670,8 +2546,8 @@
               {
                 "key": 270120,
                 "date": "2027-01-20",
-                "availableSeatsTotal": 10,
-                "AG": 10
+                "availableSeatsTotal": 9,
+                "AG": 9
               },
               {
                 "key": 270121,
@@ -2723,9 +2599,9 @@
               {
                 "key": 270128,
                 "date": "2027-01-28",
-                "availableSeatsTotal": 19,
+                "availableSeatsTotal": 15,
                 "AG": 10,
-                "AP": 9
+                "AP": 5
               },
               {
                 "key": 270129,
@@ -2820,16 +2696,15 @@
               {
                 "key": 270214,
                 "date": "2027-02-14",
-                "availableSeatsTotal": 11,
-                "AG": 10,
-                "AB": 1
+                "availableSeatsTotal": 10,
+                "AG": 10
               },
               {
                 "key": 270215,
                 "date": "2027-02-15",
-                "availableSeatsTotal": 13,
+                "availableSeatsTotal": 12,
                 "AG": 10,
-                "AP": 3
+                "AP": 2
               },
               {
                 "key": 270216,
@@ -2928,8 +2803,8 @@
               {
                 "key": 270309,
                 "date": "2027-03-09",
-                "availableSeatsTotal": 13,
-                "AG": 7,
+                "availableSeatsTotal": 11,
+                "AG": 5,
                 "AP": 6
               },
               {
@@ -2960,8 +2835,7 @@
               {
                 "key": 270314,
                 "date": "2027-03-14",
-                "availableSeatsTotal": 3,
-                "AG": 2,
+                "availableSeatsTotal": 1,
                 "AP": 1
               },
               {
@@ -2979,8 +2853,8 @@
               {
                 "key": 270405,
                 "date": "2027-04-05",
-                "availableSeatsTotal": 17,
-                "AG": 10,
+                "availableSeatsTotal": 15,
+                "AG": 8,
                 "AP": 7
               },
               {
@@ -3013,12 +2887,6 @@
                 "AB": 2
               },
               {
-                "key": 270411,
-                "date": "2027-04-11",
-                "availableSeatsTotal": 2,
-                "AG": 2
-              },
-              {
                 "key": 270414,
                 "date": "2027-04-14",
                 "availableSeatsTotal": 1,
@@ -3033,8 +2901,8 @@
               {
                 "key": 270512,
                 "date": "2027-05-12",
-                "availableSeatsTotal": 2,
-                "AG": 2
+                "availableSeatsTotal": 1,
+                "AG": 1
               },
               {
                 "key": 270513,
@@ -3052,12 +2920,6 @@
               {
                 "key": 270515,
                 "date": "2027-05-15",
-                "availableSeatsTotal": 4,
-                "AG": 4
-              },
-              {
-                "key": 270516,
-                "date": "2027-05-16",
                 "availableSeatsTotal": 2,
                 "AG": 2
               },
@@ -3066,12 +2928,6 @@
                 "date": "2027-05-17",
                 "availableSeatsTotal": 4,
                 "AG": 4
-              },
-              {
-                "key": 270519,
-                "date": "2027-05-19",
-                "availableSeatsTotal": 2,
-                "AG": 2
               },
               {
                 "key": 270520,
@@ -3172,12 +3028,6 @@
                 "AG": 2
               },
               {
-                "key": 270619,
-                "date": "2027-06-19",
-                "availableSeatsTotal": 2,
-                "AG": 2
-              },
-              {
                 "key": 270626,
                 "date": "2027-06-26",
                 "availableSeatsTotal": 3,
@@ -3193,9 +3043,8 @@
               {
                 "key": 270705,
                 "date": "2027-07-05",
-                "availableSeatsTotal": 4,
-                "AG": 2,
-                "AB": 2
+                "availableSeatsTotal": 2,
+                "AG": 2
               },
               {
                 "key": 270717,
@@ -3254,15 +3103,14 @@
               {
                 "key": 270811,
                 "date": "2027-08-11",
-                "availableSeatsTotal": 4,
-                "AG": 2,
-                "AB": 2
+                "availableSeatsTotal": 2,
+                "AG": 2
               },
               {
                 "key": 270812,
                 "date": "2027-08-12",
-                "availableSeatsTotal": 6,
-                "AG": 4,
+                "availableSeatsTotal": 4,
+                "AG": 2,
                 "AP": 2
               },
               {
@@ -3282,9 +3130,8 @@
               {
                 "key": 270815,
                 "date": "2027-08-15",
-                "availableSeatsTotal": 8,
-                "AG": 4,
-                "AP": 2,
+                "availableSeatsTotal": 4,
+                "AG": 2,
                 "AB": 2
               },
               {
@@ -3378,10 +3225,9 @@
               {
                 "key": 270830,
                 "date": "2027-08-30",
-                "availableSeatsTotal": 8,
-                "AG": 4,
-                "AP": 2,
-                "AB": 2
+                "availableSeatsTotal": 4,
+                "AG": 2,
+                "AP": 2
               },
               {
                 "key": 270901,
@@ -3489,8 +3335,8 @@
               {
                 "key": 270920,
                 "date": "2027-09-20",
-                "availableSeatsTotal": 4,
-                "AG": 4
+                "availableSeatsTotal": 2,
+                "AG": 2
               },
               {
                 "key": 270921,
@@ -3648,9 +3494,9 @@
               {
                 "key": 261212,
                 "date": "2026-12-12",
-                "availableSeatsTotal": 17,
+                "availableSeatsTotal": 16,
                 "AG": 10,
-                "AP": 7
+                "AP": 6
               },
               {
                 "key": 261213,
@@ -3664,20 +3510,6 @@
                 "date": "2026-12-14",
                 "availableSeatsTotal": 10,
                 "AG": 10
-              },
-              {
-                "key": 270108,
-                "date": "2027-01-08",
-                "availableSeatsTotal": 12,
-                "AG": 9,
-                "AP": 3
-              },
-              {
-                "key": 270109,
-                "date": "2027-01-09",
-                "availableSeatsTotal": 14,
-                "AG": 10,
-                "AP": 4
               },
               {
                 "key": 270110,
@@ -3955,9 +3787,9 @@
               {
                 "key": 270312,
                 "date": "2027-03-12",
-                "availableSeatsTotal": 16,
+                "availableSeatsTotal": 15,
                 "AG": 10,
-                "AP": 6
+                "AP": 5
               },
               {
                 "key": 270313,
@@ -4316,22 +4148,10 @@
                 "AG": 1
               },
               {
-                "key": 270625,
-                "date": "2027-06-25",
-                "availableSeatsTotal": 2,
-                "AG": 2
-              },
-              {
                 "key": 270702,
                 "date": "2027-07-02",
                 "availableSeatsTotal": 1,
                 "AG": 1
-              },
-              {
-                "key": 270730,
-                "date": "2027-07-30",
-                "availableSeatsTotal": 2,
-                "AG": 2
               },
               {
                 "key": 270731,
@@ -4360,12 +4180,6 @@
               {
                 "key": 270806,
                 "date": "2027-08-06",
-                "availableSeatsTotal": 2,
-                "AG": 2
-              },
-              {
-                "key": 270807,
-                "date": "2027-08-07",
                 "availableSeatsTotal": 2,
                 "AG": 2
               },
@@ -4462,12 +4276,6 @@
               {
                 "key": 270831,
                 "date": "2027-08-31",
-                "availableSeatsTotal": 2,
-                "AG": 2
-              },
-              {
-                "key": 270904,
-                "date": "2027-09-04",
                 "availableSeatsTotal": 2,
                 "AG": 2
               },
@@ -4675,13 +4483,6 @@
                 "AP": 4
               },
               {
-                "key": 270130,
-                "date": "2027-01-30",
-                "availableSeatsTotal": 2,
-                "AG": 1,
-                "AP": 1
-              },
-              {
                 "key": 270131,
                 "date": "2027-01-31",
                 "availableSeatsTotal": 16,
@@ -4814,8 +4615,8 @@
               {
                 "key": 270311,
                 "date": "2027-03-11",
-                "availableSeatsTotal": 8,
-                "AG": 8
+                "availableSeatsTotal": 6,
+                "AG": 6
               },
               {
                 "key": 270405,
@@ -4859,8 +4660,8 @@
               {
                 "key": 270414,
                 "date": "2027-04-14",
-                "availableSeatsTotal": 4,
-                "AG": 4
+                "availableSeatsTotal": 2,
+                "AG": 2
               },
               {
                 "key": 270415,
@@ -4889,8 +4690,8 @@
               {
                 "key": 270421,
                 "date": "2027-04-21",
-                "availableSeatsTotal": 2,
-                "AG": 2
+                "availableSeatsTotal": 1,
+                "AG": 1
               },
               {
                 "key": 270422,
@@ -4922,12 +4723,6 @@
                 "date": "2027-05-03",
                 "availableSeatsTotal": 2,
                 "AB": 2
-              },
-              {
-                "key": 270511,
-                "date": "2027-05-11",
-                "availableSeatsTotal": 2,
-                "AG": 2
               },
               {
                 "key": 270512,
@@ -5012,18 +4807,6 @@
                 "date": "2027-09-08",
                 "availableSeatsTotal": 2,
                 "AG": 2
-              },
-              {
-                "key": 270920,
-                "date": "2027-09-20",
-                "availableSeatsTotal": 2,
-                "AG": 2
-              },
-              {
-                "key": 271030,
-                "date": "2027-10-30",
-                "availableSeatsTotal": 2,
-                "AG": 2
               }
             ]
           },
@@ -5100,10 +4883,10 @@
               {
                 "key": 261214,
                 "date": "2026-12-14",
-                "availableSeatsTotal": 30,
+                "availableSeatsTotal": 27,
                 "AG": 10,
                 "AP": 10,
-                "AB": 10
+                "AB": 7
               },
               {
                 "key": 261215,
@@ -5112,12 +4895,6 @@
                 "AG": 10,
                 "AP": 7,
                 "AB": 1
-              },
-              {
-                "key": 261220,
-                "date": "2026-12-20",
-                "availableSeatsTotal": 4,
-                "AP": 4
               },
               {
                 "key": 261224,
@@ -5189,8 +4966,8 @@
               {
                 "key": 270118,
                 "date": "2027-01-18",
-                "availableSeatsTotal": 16,
-                "AG": 10,
+                "availableSeatsTotal": 12,
+                "AG": 6,
                 "AP": 6
               },
               {
@@ -5528,10 +5305,9 @@
               {
                 "key": 270407,
                 "date": "2027-04-07",
-                "availableSeatsTotal": 11,
+                "availableSeatsTotal": 9,
                 "AG": 2,
-                "AP": 7,
-                "AB": 2
+                "AP": 7
               },
               {
                 "key": 270408,
@@ -5570,14 +5346,14 @@
               {
                 "key": 270417,
                 "date": "2027-04-17",
-                "availableSeatsTotal": 3,
-                "AG": 3
+                "availableSeatsTotal": 1,
+                "AG": 1
               },
               {
                 "key": 270418,
                 "date": "2027-04-18",
-                "availableSeatsTotal": 3,
-                "AG": 3
+                "availableSeatsTotal": 1,
+                "AG": 1
               },
               {
                 "key": 270421,
@@ -5600,9 +5376,8 @@
               {
                 "key": 270424,
                 "date": "2027-04-24",
-                "availableSeatsTotal": 8,
-                "AG": 4,
-                "AP": 4
+                "availableSeatsTotal": 4,
+                "AG": 4
               },
               {
                 "key": 270425,
@@ -5878,12 +5653,6 @@
                 "AG": 2
               },
               {
-                "key": 270723,
-                "date": "2027-07-23",
-                "availableSeatsTotal": 2,
-                "AG": 2
-              },
-              {
                 "key": 270729,
                 "date": "2027-07-29",
                 "availableSeatsTotal": 2,
@@ -5892,12 +5661,6 @@
               {
                 "key": 270806,
                 "date": "2027-08-06",
-                "availableSeatsTotal": 2,
-                "AG": 2
-              },
-              {
-                "key": 270811,
-                "date": "2027-08-11",
                 "availableSeatsTotal": 2,
                 "AG": 2
               },
@@ -6022,18 +5785,6 @@
                 "AG": 1
               },
               {
-                "key": 270916,
-                "date": "2027-09-16",
-                "availableSeatsTotal": 2,
-                "AG": 2
-              },
-              {
-                "key": 270917,
-                "date": "2027-09-17",
-                "availableSeatsTotal": 2,
-                "AG": 2
-              },
-              {
                 "key": 270918,
                 "date": "2027-09-18",
                 "availableSeatsTotal": 4,
@@ -6127,9 +5878,8 @@
               {
                 "key": 271030,
                 "date": "2027-10-30",
-                "availableSeatsTotal": 4,
-                "AG": 2,
-                "AB": 2
+                "availableSeatsTotal": 2,
+                "AG": 2
               },
               {
                 "key": 271031,
@@ -6167,24 +5917,14 @@
               {
                 "key": 261231,
                 "date": "2026-12-31",
-                "availableSeatsTotal": 9,
-                "AG": 6,
-                "AP": 3
+                "availableSeatsTotal": 6,
+                "AG": 6
               },
               {
                 "key": 270106,
                 "date": "2027-01-06",
-                "availableSeatsTotal": 19,
-                "AG": 10,
-                "AP": 7,
-                "AB": 2
-              },
-              {
-                "key": 270107,
-                "date": "2027-01-07",
-                "availableSeatsTotal": 10,
-                "AG": 8,
-                "AB": 2
+                "availableSeatsTotal": 6,
+                "AG": 6
               },
               {
                 "key": 270110,
@@ -6236,8 +5976,8 @@
               {
                 "key": 270120,
                 "date": "2027-01-20",
-                "availableSeatsTotal": 10,
-                "AG": 10
+                "availableSeatsTotal": 9,
+                "AG": 9
               },
               {
                 "key": 270121,
@@ -6385,9 +6125,8 @@
               {
                 "key": 270214,
                 "date": "2027-02-14",
-                "availableSeatsTotal": 10,
-                "AG": 9,
-                "AB": 1
+                "availableSeatsTotal": 9,
+                "AG": 9
               },
               {
                 "key": 270215,
@@ -6435,8 +6174,8 @@
               {
                 "key": 270223,
                 "date": "2027-02-23",
-                "availableSeatsTotal": 11,
-                "AG": 10,
+                "availableSeatsTotal": 10,
+                "AG": 9,
                 "AP": 1
               },
               {
@@ -6484,8 +6223,8 @@
               {
                 "key": 270309,
                 "date": "2027-03-09",
-                "availableSeatsTotal": 13,
-                "AG": 7,
+                "availableSeatsTotal": 11,
+                "AG": 5,
                 "AP": 6
               },
               {
@@ -6515,12 +6254,6 @@
                 "AG": 6
               },
               {
-                "key": 270314,
-                "date": "2027-03-14",
-                "availableSeatsTotal": 2,
-                "AG": 2
-              },
-              {
                 "key": 270315,
                 "date": "2027-03-15",
                 "availableSeatsTotal": 2,
@@ -6535,8 +6268,8 @@
               {
                 "key": 270405,
                 "date": "2027-04-05",
-                "availableSeatsTotal": 11,
-                "AG": 10,
+                "availableSeatsTotal": 9,
+                "AG": 8,
                 "AP": 1
               },
               {
@@ -6569,12 +6302,6 @@
                 "AB": 2
               },
               {
-                "key": 270411,
-                "date": "2027-04-11",
-                "availableSeatsTotal": 2,
-                "AG": 2
-              },
-              {
                 "key": 270414,
                 "date": "2027-04-14",
                 "availableSeatsTotal": 1,
@@ -6589,8 +6316,8 @@
               {
                 "key": 270512,
                 "date": "2027-05-12",
-                "availableSeatsTotal": 2,
-                "AG": 2
+                "availableSeatsTotal": 1,
+                "AG": 1
               },
               {
                 "key": 270513,
@@ -6612,22 +6339,10 @@
                 "AG": 2
               },
               {
-                "key": 270516,
-                "date": "2027-05-16",
-                "availableSeatsTotal": 2,
-                "AG": 2
-              },
-              {
                 "key": 270517,
                 "date": "2027-05-17",
                 "availableSeatsTotal": 4,
                 "AG": 4
-              },
-              {
-                "key": 270519,
-                "date": "2027-05-19",
-                "availableSeatsTotal": 2,
-                "AG": 2
               },
               {
                 "key": 270520,
@@ -6743,9 +6458,8 @@
               {
                 "key": 270705,
                 "date": "2027-07-05",
-                "availableSeatsTotal": 4,
-                "AG": 2,
-                "AB": 2
+                "availableSeatsTotal": 2,
+                "AG": 2
               },
               {
                 "key": 270712,
@@ -6757,9 +6471,8 @@
               {
                 "key": 270716,
                 "date": "2027-07-16",
-                "availableSeatsTotal": 4,
-                "AG": 2,
-                "AB": 2
+                "availableSeatsTotal": 2,
+                "AG": 2
               },
               {
                 "key": 270717,
@@ -6770,9 +6483,8 @@
               {
                 "key": 270718,
                 "date": "2027-07-18",
-                "availableSeatsTotal": 4,
-                "AG": 2,
-                "AB": 2
+                "availableSeatsTotal": 2,
+                "AG": 2
               },
               {
                 "key": 270722,
@@ -6837,9 +6549,8 @@
               {
                 "key": 270804,
                 "date": "2027-08-04",
-                "availableSeatsTotal": 4,
-                "AG": 2,
-                "AB": 2
+                "availableSeatsTotal": 2,
+                "AG": 2
               },
               {
                 "key": 270805,
@@ -6877,15 +6588,14 @@
               {
                 "key": 270811,
                 "date": "2027-08-11",
-                "availableSeatsTotal": 4,
-                "AG": 2,
-                "AB": 2
+                "availableSeatsTotal": 2,
+                "AG": 2
               },
               {
                 "key": 270812,
                 "date": "2027-08-12",
-                "availableSeatsTotal": 6,
-                "AG": 4,
+                "availableSeatsTotal": 4,
+                "AG": 2,
                 "AP": 2
               },
               {
@@ -6905,9 +6615,8 @@
               {
                 "key": 270815,
                 "date": "2027-08-15",
-                "availableSeatsTotal": 8,
-                "AG": 4,
-                "AP": 2,
+                "availableSeatsTotal": 4,
+                "AG": 2,
                 "AB": 2
               },
               {
@@ -7001,10 +6710,9 @@
               {
                 "key": 270830,
                 "date": "2027-08-30",
-                "availableSeatsTotal": 8,
-                "AG": 4,
-                "AP": 2,
-                "AB": 2
+                "availableSeatsTotal": 4,
+                "AG": 2,
+                "AP": 2
               },
               {
                 "key": 270901,
@@ -7112,8 +6820,8 @@
               {
                 "key": 270920,
                 "date": "2027-09-20",
-                "availableSeatsTotal": 4,
-                "AG": 4
+                "availableSeatsTotal": 2,
+                "AG": 2
               },
               {
                 "key": 270921,
@@ -7176,9 +6884,9 @@
               {
                 "key": 271001,
                 "date": "2027-10-01",
-                "availableSeatsTotal": 8,
+                "availableSeatsTotal": 7,
                 "AG": 2,
-                "AP": 6
+                "AP": 5
               },
               {
                 "key": 271002,
@@ -7261,10 +6969,10 @@
               {
                 "key": 261208,
                 "date": "2026-12-08",
-                "availableSeatsTotal": 20,
+                "availableSeatsTotal": 19,
                 "AG": 10,
                 "AP": 8,
-                "AB": 2
+                "AB": 1
               },
               {
                 "key": 261211,
@@ -7276,9 +6984,9 @@
               {
                 "key": 261212,
                 "date": "2026-12-12",
-                "availableSeatsTotal": 18,
-                "AG": 10,
-                "AP": 8
+                "availableSeatsTotal": 8,
+                "AG": 2,
+                "AP": 6
               },
               {
                 "key": 261213,
@@ -7310,18 +7018,11 @@
                 "AP": 6
               },
               {
-                "key": 270109,
-                "date": "2027-01-09",
-                "availableSeatsTotal": 14,
-                "AG": 10,
-                "AP": 4
-              },
-              {
                 "key": 270111,
                 "date": "2027-01-11",
-                "availableSeatsTotal": 14,
+                "availableSeatsTotal": 13,
                 "AG": 10,
-                "AP": 4
+                "AP": 3
               },
               {
                 "key": 270112,
@@ -7400,10 +7101,9 @@
               {
                 "key": 270131,
                 "date": "2027-01-31",
-                "availableSeatsTotal": 22,
+                "availableSeatsTotal": 20,
                 "AG": 10,
-                "AP": 10,
-                "AB": 2
+                "AP": 10
               },
               {
                 "key": 270201,
@@ -7565,9 +7265,9 @@
               {
                 "key": 270312,
                 "date": "2027-03-12",
-                "availableSeatsTotal": 17,
+                "availableSeatsTotal": 15,
                 "AG": 10,
-                "AP": 7
+                "AP": 5
               },
               {
                 "key": 270313,
@@ -7759,8 +7459,8 @@
               {
                 "key": 270506,
                 "date": "2027-05-06",
-                "availableSeatsTotal": 2,
-                "AG": 2
+                "availableSeatsTotal": 1,
+                "AG": 1
               },
               {
                 "key": 270507,
@@ -7941,12 +7641,6 @@
                 "AG": 2
               },
               {
-                "key": 270625,
-                "date": "2027-06-25",
-                "availableSeatsTotal": 2,
-                "AG": 2
-              },
-              {
                 "key": 270626,
                 "date": "2027-06-26",
                 "availableSeatsTotal": 2,
@@ -7957,18 +7651,6 @@
                 "date": "2027-07-02",
                 "availableSeatsTotal": 1,
                 "AG": 1
-              },
-              {
-                "key": 270729,
-                "date": "2027-07-29",
-                "availableSeatsTotal": 2,
-                "AG": 2
-              },
-              {
-                "key": 270730,
-                "date": "2027-07-30",
-                "availableSeatsTotal": 2,
-                "AG": 2
               },
               {
                 "key": 270731,
@@ -7991,12 +7673,6 @@
               {
                 "key": 270806,
                 "date": "2027-08-06",
-                "availableSeatsTotal": 2,
-                "AG": 2
-              },
-              {
-                "key": 270807,
-                "date": "2027-08-07",
                 "availableSeatsTotal": 2,
                 "AG": 2
               },
@@ -8093,12 +7769,6 @@
               {
                 "key": 270831,
                 "date": "2027-08-31",
-                "availableSeatsTotal": 2,
-                "AG": 2
-              },
-              {
-                "key": 270904,
-                "date": "2027-09-04",
                 "availableSeatsTotal": 2,
                 "AG": 2
               },
@@ -8220,8 +7890,8 @@
               {
                 "key": 271009,
                 "date": "2027-10-09",
-                "availableSeatsTotal": 4,
-                "AG": 4
+                "availableSeatsTotal": 2,
+                "AG": 2
               },
               {
                 "key": 271010,
@@ -8232,9 +7902,8 @@
               {
                 "key": 271011,
                 "date": "2027-10-11",
-                "availableSeatsTotal": 4,
-                "AG": 2,
-                "AB": 2
+                "availableSeatsTotal": 2,
+                "AG": 2
               },
               {
                 "key": 271012,
@@ -8331,13 +8000,6 @@
                 "date": "2027-01-29",
                 "availableSeatsTotal": 14,
                 "AG": 10,
-                "AP": 4
-              },
-              {
-                "key": 270130,
-                "date": "2027-01-30",
-                "availableSeatsTotal": 5,
-                "AG": 1,
                 "AP": 4
               },
               {
@@ -8480,8 +8142,8 @@
               {
                 "key": 270311,
                 "date": "2027-03-11",
-                "availableSeatsTotal": 8,
-                "AG": 8
+                "availableSeatsTotal": 6,
+                "AG": 6
               },
               {
                 "key": 270405,
@@ -8525,8 +8187,8 @@
               {
                 "key": 270414,
                 "date": "2027-04-14",
-                "availableSeatsTotal": 4,
-                "AG": 4
+                "availableSeatsTotal": 2,
+                "AG": 2
               },
               {
                 "key": 270415,
@@ -8555,8 +8217,8 @@
               {
                 "key": 270421,
                 "date": "2027-04-21",
-                "availableSeatsTotal": 2,
-                "AG": 2
+                "availableSeatsTotal": 1,
+                "AG": 1
               },
               {
                 "key": 270422,
@@ -8588,12 +8250,6 @@
                 "date": "2027-05-03",
                 "availableSeatsTotal": 2,
                 "AB": 2
-              },
-              {
-                "key": 270511,
-                "date": "2027-05-11",
-                "availableSeatsTotal": 2,
-                "AG": 2
               },
               {
                 "key": 270512,
@@ -8666,12 +8322,6 @@
                 "date": "2027-09-08",
                 "availableSeatsTotal": 1,
                 "AG": 1
-              },
-              {
-                "key": 270920,
-                "date": "2027-09-20",
-                "availableSeatsTotal": 2,
-                "AG": 2
               }
             ]
           },
@@ -9130,8 +8780,8 @@
               {
                 "key": 270311,
                 "date": "2027-03-11",
-                "availableSeatsTotal": 10,
-                "AG": 10
+                "availableSeatsTotal": 8,
+                "AG": 8
               },
               {
                 "key": 270312,
@@ -9177,10 +8827,9 @@
               {
                 "key": 270408,
                 "date": "2027-04-08",
-                "availableSeatsTotal": 20,
+                "availableSeatsTotal": 18,
                 "AG": 10,
-                "AP": 8,
-                "AB": 2
+                "AP": 8
               },
               {
                 "key": 270409,
@@ -9205,8 +8854,8 @@
               {
                 "key": 270418,
                 "date": "2027-04-18",
-                "availableSeatsTotal": 3,
-                "AG": 3
+                "availableSeatsTotal": 1,
+                "AG": 1
               },
               {
                 "key": 270422,
@@ -9229,9 +8878,8 @@
               {
                 "key": 270425,
                 "date": "2027-04-25",
-                "availableSeatsTotal": 8,
-                "AG": 4,
-                "AP": 4
+                "availableSeatsTotal": 4,
+                "AG": 4
               },
               {
                 "key": 270426,
@@ -9479,36 +9127,6 @@
                 "AG": 2
               },
               {
-                "key": 270702,
-                "date": "2027-07-02",
-                "availableSeatsTotal": 2,
-                "AG": 2
-              },
-              {
-                "key": 270722,
-                "date": "2027-07-22",
-                "availableSeatsTotal": 2,
-                "AG": 2
-              },
-              {
-                "key": 270723,
-                "date": "2027-07-23",
-                "availableSeatsTotal": 2,
-                "AG": 2
-              },
-              {
-                "key": 270728,
-                "date": "2027-07-28",
-                "availableSeatsTotal": 2,
-                "AG": 2
-              },
-              {
-                "key": 270729,
-                "date": "2027-07-29",
-                "availableSeatsTotal": 2,
-                "AG": 2
-              },
-              {
                 "key": 270730,
                 "date": "2027-07-30",
                 "availableSeatsTotal": 2,
@@ -9641,18 +9259,6 @@
                 "AG": 1
               },
               {
-                "key": 270916,
-                "date": "2027-09-16",
-                "availableSeatsTotal": 2,
-                "AG": 2
-              },
-              {
-                "key": 270917,
-                "date": "2027-09-17",
-                "availableSeatsTotal": 2,
-                "AG": 2
-              },
-              {
                 "key": 270918,
                 "date": "2027-09-18",
                 "availableSeatsTotal": 4,
@@ -9778,17 +9384,8 @@
               {
                 "key": 270106,
                 "date": "2027-01-06",
-                "availableSeatsTotal": 22,
-                "AG": 10,
-                "AP": 10,
-                "AB": 2
-              },
-              {
-                "key": 270107,
-                "date": "2027-01-07",
-                "availableSeatsTotal": 10,
-                "AG": 8,
-                "AB": 2
+                "availableSeatsTotal": 6,
+                "AG": 6
               },
               {
                 "key": 270110,
@@ -9819,9 +9416,9 @@
               {
                 "key": 270117,
                 "date": "2027-01-17",
-                "availableSeatsTotal": 20,
+                "availableSeatsTotal": 19,
                 "AG": 10,
-                "AP": 10
+                "AP": 9
               },
               {
                 "key": 270118,
@@ -9840,8 +9437,8 @@
               {
                 "key": 270120,
                 "date": "2027-01-20",
-                "availableSeatsTotal": 10,
-                "AG": 10
+                "availableSeatsTotal": 9,
+                "AG": 9
               },
               {
                 "key": 270121,
@@ -9990,16 +9587,15 @@
               {
                 "key": 270214,
                 "date": "2027-02-14",
-                "availableSeatsTotal": 11,
-                "AG": 10,
-                "AB": 1
+                "availableSeatsTotal": 10,
+                "AG": 10
               },
               {
                 "key": 270215,
                 "date": "2027-02-15",
-                "availableSeatsTotal": 13,
+                "availableSeatsTotal": 12,
                 "AG": 10,
-                "AP": 3
+                "AP": 2
               },
               {
                 "key": 270216,
@@ -10104,8 +9700,8 @@
               {
                 "key": 270309,
                 "date": "2027-03-09",
-                "availableSeatsTotal": 13,
-                "AG": 7,
+                "availableSeatsTotal": 11,
+                "AG": 5,
                 "AP": 6
               },
               {
@@ -10136,8 +9732,7 @@
               {
                 "key": 270314,
                 "date": "2027-03-14",
-                "availableSeatsTotal": 3,
-                "AG": 2,
+                "availableSeatsTotal": 1,
                 "AP": 1
               },
               {
@@ -10155,8 +9750,8 @@
               {
                 "key": 270405,
                 "date": "2027-04-05",
-                "availableSeatsTotal": 17,
-                "AG": 10,
+                "availableSeatsTotal": 15,
+                "AG": 8,
                 "AP": 7
               },
               {
@@ -10189,12 +9784,6 @@
                 "AB": 2
               },
               {
-                "key": 270411,
-                "date": "2027-04-11",
-                "availableSeatsTotal": 2,
-                "AG": 2
-              },
-              {
                 "key": 270414,
                 "date": "2027-04-14",
                 "availableSeatsTotal": 1,
@@ -10209,8 +9798,8 @@
               {
                 "key": 270512,
                 "date": "2027-05-12",
-                "availableSeatsTotal": 2,
-                "AG": 2
+                "availableSeatsTotal": 1,
+                "AG": 1
               },
               {
                 "key": 270513,
@@ -10228,12 +9817,6 @@
               {
                 "key": 270515,
                 "date": "2027-05-15",
-                "availableSeatsTotal": 4,
-                "AG": 4
-              },
-              {
-                "key": 270516,
-                "date": "2027-05-16",
                 "availableSeatsTotal": 2,
                 "AG": 2
               },
@@ -10242,12 +9825,6 @@
                 "date": "2027-05-17",
                 "availableSeatsTotal": 4,
                 "AG": 4
-              },
-              {
-                "key": 270519,
-                "date": "2027-05-19",
-                "availableSeatsTotal": 2,
-                "AG": 2
               },
               {
                 "key": 270520,
@@ -10362,9 +9939,8 @@
               {
                 "key": 270705,
                 "date": "2027-07-05",
-                "availableSeatsTotal": 4,
-                "AG": 2,
-                "AB": 2
+                "availableSeatsTotal": 2,
+                "AG": 2
               },
               {
                 "key": 270712,
@@ -10376,9 +9952,8 @@
               {
                 "key": 270716,
                 "date": "2027-07-16",
-                "availableSeatsTotal": 4,
-                "AG": 2,
-                "AB": 2
+                "availableSeatsTotal": 2,
+                "AG": 2
               },
               {
                 "key": 270717,
@@ -10389,9 +9964,8 @@
               {
                 "key": 270718,
                 "date": "2027-07-18",
-                "availableSeatsTotal": 4,
-                "AG": 2,
-                "AB": 2
+                "availableSeatsTotal": 2,
+                "AG": 2
               },
               {
                 "key": 270723,
@@ -10444,9 +10018,8 @@
               {
                 "key": 270804,
                 "date": "2027-08-04",
-                "availableSeatsTotal": 4,
-                "AG": 2,
-                "AB": 2
+                "availableSeatsTotal": 2,
+                "AG": 2
               },
               {
                 "key": 270805,
@@ -10485,15 +10058,14 @@
               {
                 "key": 270811,
                 "date": "2027-08-11",
-                "availableSeatsTotal": 4,
-                "AG": 2,
-                "AB": 2
+                "availableSeatsTotal": 2,
+                "AG": 2
               },
               {
                 "key": 270812,
                 "date": "2027-08-12",
-                "availableSeatsTotal": 6,
-                "AG": 4,
+                "availableSeatsTotal": 4,
+                "AG": 2,
                 "AP": 2
               },
               {
@@ -10513,9 +10085,8 @@
               {
                 "key": 270815,
                 "date": "2027-08-15",
-                "availableSeatsTotal": 8,
-                "AG": 4,
-                "AP": 2,
+                "availableSeatsTotal": 4,
+                "AG": 2,
                 "AB": 2
               },
               {
@@ -10609,10 +10180,9 @@
               {
                 "key": 270830,
                 "date": "2027-08-30",
-                "availableSeatsTotal": 8,
-                "AG": 4,
-                "AP": 2,
-                "AB": 2
+                "availableSeatsTotal": 4,
+                "AG": 2,
+                "AP": 2
               },
               {
                 "key": 270901,
@@ -10720,8 +10290,8 @@
               {
                 "key": 270920,
                 "date": "2027-09-20",
-                "availableSeatsTotal": 4,
-                "AG": 4
+                "availableSeatsTotal": 2,
+                "AG": 2
               },
               {
                 "key": 270921,
@@ -10782,12 +10352,6 @@
                 "AP": 2
               },
               {
-                "key": 271001,
-                "date": "2027-10-01",
-                "availableSeatsTotal": 6,
-                "AP": 6
-              },
-              {
                 "key": 271002,
                 "date": "2027-10-02",
                 "availableSeatsTotal": 2,
@@ -10820,9 +10384,8 @@
               {
                 "key": 271011,
                 "date": "2027-10-11",
-                "availableSeatsTotal": 6,
-                "AG": 4,
-                "AB": 2
+                "availableSeatsTotal": 4,
+                "AG": 4
               }
             ]
           },
