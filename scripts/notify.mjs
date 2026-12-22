@@ -4,7 +4,7 @@
 // contain a seat count higher than what was last notified for the same
 // source/route/direction/date/cabin (see config/notify-preferences.json),
 // so re-runs never repeat old news but do re-alert if more seats open up
-// later. Never touches SAS, awardhacks.se or roamsnap.com itself — only
+// later or if availability disappeared and then came back. Never touches SAS, awardhacks.se or roamsnap.com itself — only
 // reads the already-published data files.
 
 import { mkdir, rename, writeFile, rm, readFile } from "node:fs/promises";
@@ -199,22 +199,26 @@ async function main() {
     return;
   }
 
-  const state = (await readJsonIfExists(STATE_PATH)) || {};
+  const prevState = (await readJsonIfExists(STATE_PATH)) || {};
+  // Rebuilt from scratch each run: a match that disappears is forgotten, so
+  // it alerts again whenever it comes back.
+  const state = {};
   const newMatches = [];
 
   for (const source of config.sources) {
     const payload = await readJsonIfExists(SOURCE_FILES[source]);
     for (const match of collectMatches(source, payload, config)) {
       const key = `${match.source}|${match.comboId}|${match.direction}|${match.date}|${match.cabin}`;
-      const prevCount = typeof state[key] === "number" ? state[key] : 0;
-      if (match.count > prevCount) {
-        newMatches.push(match);
-        state[key] = match.count;
-      }
+      const prevCount = typeof prevState[key] === "number" ? prevState[key] : 0;
+      if (match.count > prevCount) newMatches.push(match);
+      state[key] = match.count;
     }
   }
 
   if (newMatches.length === 0) {
+    if (JSON.stringify(state) !== JSON.stringify(prevState)) {
+      await writeAtomic(STATE_PATH, JSON.stringify(state, null, 2) + "\n");
+    }
     console.log("No new matches since last check.");
     return;
   }
